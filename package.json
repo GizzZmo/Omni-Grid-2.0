@@ -39,18 +39,18 @@
     "@google/genai": "^2.23.0",
     "@monaco-editor/react": "^4.7.0",
     "@testing-library/dom": "^10.4.2",
-    "lucide-react": "1.47.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-grid-layout": "2.2.4",
-    "zustand": "5.0.15"
+    "zustand": "5.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/react-grid-layout": "^2.1.0",
     "@typescript-eslint/eslint-plugin": "^8.70.0",
